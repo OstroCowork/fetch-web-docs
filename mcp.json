@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "type": "mcp",
+  "slug": "fetch-web-docs",
+  "displayName": "Web & API Docs Fetch MCP",
+  "version": "1.0.0",
+  "category": "documentation",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Fetches live technical documentation and converts HTML pages into clean LLM-friendly Markdown.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@kazuph/mcp-fetch"
+  ],
+  "requiredEnv": [],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/fetch-web-docs#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/fetch-web-docs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/fetch-web-docs.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/fetch-web-docs"
+  }
+}
